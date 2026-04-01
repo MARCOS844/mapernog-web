@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: #020617;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0");
+  background-size: cover;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.75);
+  height: 100%;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.logo {
+  width: 80px;
+}
+
+.hero h1 {
+  font-size: 45px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #00ffcc;
+  color: black;
+  text-decoration: none;
+}
+
+/* SECCIONES */
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0f172a;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #00ffcc;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #00ffcc;
+  color: black;
+}
+
+/* FORM */
+input, textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 260px;
+}
+
+button {
+  padding: 12px;
+  background: #00ffcc;
+  border: none;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+/* ANIMACIÓN */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
